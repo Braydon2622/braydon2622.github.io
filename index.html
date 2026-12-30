@@ -331,7 +331,7 @@
         <div class="show-name"><p class="show-kind">Live wallpaper · Mac and Windows</p><h3>Desktop Reef</h3></div>
         <p class="show-line">Also live, not a video: drag an icon and the beach moves with it. A tropical lagoon that grows around your desktop. Coral fills the water between your icons, the light follows your clock, the sky follows your weather, and a file dropped in the whirlpool goes to the bin.</p>
         <div class="show-buy">
-          <p class="show-status"><span class="dot live"></span>Released · v2.0.0 · Free</p>
+          <p class="show-status"><span class="dot live"></span>Released · v2.0.1 · Free</p>
           <div class="row">
             <a class="btn amber" href="https://azokistudios.com/desktop-reef/" target="_blank" rel="noopener">See it full screen <span class="arr" aria-hidden="true">↗</span></a>
             <a class="btn" href="https://azokistudios.com/desktop-reef/#get" target="_blank" rel="noopener">Download free</a>
@@ -652,7 +652,7 @@
 <script type="module">
 /* the live wallpapers come from azokistudios.com; if that can't be reached the pictures stay */
 const base = ['localhost', '127.0.0.1'].includes(location.hostname) ? 'http://' + location.hostname + ':8130' : 'https://azokistudios.com';
-import(base + '/live/stage.js?v=234').then((m) => m.frames()).catch(() => {});
+import(base + '/live/stage.js?v=235').then((m) => m.frames()).catch(() => {});
 </script>
 <script>/* old links to #made moved to the Made page */if(['#made','#stitch','#azoki'].includes(location.hash))location.replace('made/'+location.hash)</script>
 <script>/* old resume links point to #sales-demo */if(location.hash==='#sales-demo')addEventListener('load',()=>document.getElementById('demo-video')?.scrollIntoView())</script>
