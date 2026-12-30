@@ -294,7 +294,7 @@
         <button type="button" role="tab" data-to="open" data-still="video/studio/sea-open.jpg" aria-selected="false">Open water</button>
       </div>
       <div class="show-info" data-for="realm">
-        <div class="show-name"><p class="show-kind">Live wallpaper · Windows, Mac next</p><h3>Code Realm</h3></div>
+        <div class="show-name"><p class="show-kind">Live wallpaper · Mac and Windows</p><h3>Code Realm</h3></div>
         <p class="show-line">Ten cinematic paintings redrawn live in thousands of coloured letters: figures breathe, banners ripple, lightning strikes, and the light follows your real clock. The paintings are AI-assisted; the tracing, movement and letters are code.</p>
         <div class="show-buy">
           <p class="show-status"><span class="dot live"></span>Released · Free</p><!--v-->
@@ -305,7 +305,7 @@
         </div>
       </div>
       <div class="show-info" data-for="sea" hidden>
-        <div class="show-name"><p class="show-kind">Live wallpaper · Windows, Mac next</p><h3>Code Sea</h3></div>
+        <div class="show-name"><p class="show-kind">Live wallpaper · Mac and Windows</p><h3>Code Sea</h3></div>
         <p class="show-line">A living ocean drawn entirely in text. Every creature is a 3D model redrawn in letters each frame. Sweep through the fish, click to feed them, and on your desktop a whale rises at the top of every hour.</p>
         <div class="show-buy">
           <p class="show-status"><span class="dot live"></span>Released · Free</p><!--v-->
@@ -648,7 +648,7 @@
 <script type="module">
 /* the live wallpapers come from azokistudios.com; if that can't be reached the pictures stay */
 const base = ['localhost', '127.0.0.1'].includes(location.hostname) ? 'http://' + location.hostname + ':8130' : 'https://azokistudios.com';
-import(base + '/live/stage.js?v=230').then((m) => m.frames()).catch(() => {});
+import(base + '/live/stage.js?v=231').then((m) => m.frames()).catch(() => {});
 </script>
 <script>/* old links to #made moved to the Made page */if(['#made','#stitch','#azoki'].includes(location.hash))location.replace('made/'+location.hash)</script>
 <script>/* old resume links point to #sales-demo */if(location.hash==='#sales-demo')addEventListener('load',()=>document.getElementById('demo-video')?.scrollIntoView())</script>
