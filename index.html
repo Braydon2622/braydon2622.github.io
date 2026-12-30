@@ -319,18 +319,22 @@
   </section>
 
   <section class="wrap" id="reef">
-    <article class="show reveal" style="--accent:#3fe6cf">
-      <div class="show-screen">
-        <video muted playsinline loop preload="none" poster="video/studio/reef-day.jpg" data-clip="reef-day" aria-label="Desktop Reef running: a tropical lagoon seen from above, with desktop icons on a sand island"></video>
+    <article class="show duo reefshow reveal" id="reefLive" style="--accent:#3fe6cf">
+      <div class="show-screen" data-azoki="reef" data-scene="day" data-with="#reefLive" data-icons="10"><img src="video/studio/reef-day.jpg" alt="Desktop Reef at midday: desktop icons on an island of sand in a turquoise lagoon full of coral, fish and boats" loading="lazy" width="1280" height="720"></div>
+      <div class="show-tabs" role="tablist" aria-label="Time and weather in the lagoon">
+        <button type="button" role="tab" data-to="day" data-still="video/studio/reef-day.jpg" aria-selected="true">Midday</button>
+        <button type="button" role="tab" data-to="gold" data-still="video/studio/reef-gold.jpg" aria-selected="false">Golden hour</button>
+        <button type="button" role="tab" data-to="night" data-still="video/studio/reef-night.jpg" aria-selected="false">Night</button>
+        <button type="button" role="tab" data-to="storm" data-still="video/studio/reef-storm.jpg" aria-selected="false">Storm</button>
       </div>
       <div class="show-info">
-        <div class="show-name"><p class="show-kind">Live wallpaper · Windows · new this week</p><h3>Desktop Reef</h3></div>
-        <p class="show-line">A tropical lagoon that grows around your desktop icons. Icons sit on islands of sand, coral fills the water between them, the sky follows your real weather, and a file dragged into the whirlpool goes to the Recycle Bin.</p>
+        <div class="show-name"><p class="show-kind">Live wallpaper · Mac and Windows</p><h3>Desktop Reef</h3></div>
+        <p class="show-line">Also live, not a video: drag an icon and the beach moves with it. A tropical lagoon that grows around your desktop. Coral fills the water between your icons, the light follows your clock, the sky follows your weather, and a file dropped in the whirlpool goes to the bin.</p>
         <div class="show-buy">
-          <p class="show-status"><span class="dot live"></span>Released · v1.0.2 · Free</p>
+          <p class="show-status"><span class="dot live"></span>Released · v2.0.0 · Free</p>
           <div class="row">
-            <a class="btn amber" href="https://braydon262.itch.io/desktop-reef" target="_blank" rel="noopener">Download free</a>
-            <a class="btn" href="https://azokistudios.com/desktop-reef/" target="_blank" rel="noopener">Read more <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="btn amber" href="https://azokistudios.com/desktop-reef/" target="_blank" rel="noopener">See it full screen <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="btn" href="https://azokistudios.com/desktop-reef/#get" target="_blank" rel="noopener">Download free</a>
           </div>
         </div>
       </div>
@@ -648,7 +652,7 @@
 <script type="module">
 /* the live wallpapers come from azokistudios.com; if that can't be reached the pictures stay */
 const base = ['localhost', '127.0.0.1'].includes(location.hostname) ? 'http://' + location.hostname + ':8130' : 'https://azokistudios.com';
-import(base + '/live/stage.js?v=232').then((m) => m.frames()).catch(() => {});
+import(base + '/live/stage.js?v=233').then((m) => m.frames()).catch(() => {});
 </script>
 <script>/* old links to #made moved to the Made page */if(['#made','#stitch','#azoki'].includes(location.hash))location.replace('made/'+location.hash)</script>
 <script>/* old resume links point to #sales-demo */if(location.hash==='#sales-demo')addEventListener('load',()=>document.getElementById('demo-video')?.scrollIntoView())</script>
