@@ -637,3 +637,16 @@ h1 em,h2 em,h3 em{font-family:inherit;font-style:normal;font-weight:inherit;font
 .show-buy .row{flex-wrap:nowrap}
 @media (max-width:980px){.show-info{grid-template-columns:1fr;gap:16px}.show-buy .row{flex-wrap:wrap}}
 @media (min-width:761px){.nums.n3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Code Realm and Code Sea, live */
+.duo{--accent:#f0b25a}
+.duo:has([data-now="sea"]){--accent:#6fe7ff}
+.duo-switch{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:4px}
+.duo-switch button{font:600 17px var(--body);padding:12px 22px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.duo-switch button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#14110d}
+.duo-switch span{margin-left:10px;color:var(--soft);font-size:15px}
+.show-screen>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.duo .show-screen{cursor:crosshair;touch-action:pan-y;box-shadow:none}
+.demo-cv{position:absolute;inset:0;width:100%;height:100%;z-index:1;transition:opacity .5s}
+.duo [hidden]{display:none}
+@media (max-width:700px){.duo .show-screen{aspect-ratio:4/5}.duo-switch span{margin-left:2px}}

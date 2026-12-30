@@ -260,7 +260,7 @@
   <div class="wrap st-intro">
     <p class="label"><b>02</b>Azoki Studios · my one-person studio</p>
     <h2>Software I design, build and ship myself.</h2>
-    <p class="lead">Live wallpapers, a web tool, desktop companions and a browser extension. Everything below is real footage of the apps running, not mock-ups.</p>
+    <p class="lead">Live wallpapers, a web tool, desktop companions and a browser extension. The first two run live on this page; the rest is real footage, not mock-ups.</p>
     <div class="st-stats">
       <div><b>8</b><span>products</span></div>
       <div><b>4</b><span>released this month</span></div>
@@ -268,53 +268,50 @@
     </div>
   </div>
 
-  <section class="wrap" id="codesea">
-    <article class="show reveal" style="--accent:#6fe7ff">
-      <div class="show-screen">
-        <video muted playsinline preload="none" poster="video/studio/sea-whale.jpg" data-clip="sea-whale" aria-label="Code Sea running: an ocean drawn in text characters"></video>
+  <!-- Code Realm and Code Sea: the real wallpapers, running live. The demo is loaded from azokistudios.com/live -->
+  <section class="wrap" id="live">
+    <span id="coderealm"></span><span id="codesea"></span>
+    <article class="show duo reveal" id="duo">
+      <div class="duo-switch" role="group" aria-label="Which wallpaper">
+        <button type="button" data-kind="realm" data-first="high-pass" data-still="video/studio/realm-highpass.jpg" aria-pressed="true">Code Realm</button>
+        <button type="button" data-kind="sea" data-first="whale" data-still="video/studio/sea-whale.jpg" aria-pressed="false">Code Sea</button>
+        <span>Not a video. Both run live, right here.</span>
       </div>
-      <div class="show-tabs" role="tablist" aria-label="Code Sea scenes">
-        <button role="tab" data-clip="sea-whale" aria-selected="true">The whale</button>
-        <button role="tab" data-clip="sea-school" aria-selected="false">The school</button>
-        <button role="tab" data-clip="sea-bloom" aria-selected="false">Jelly bloom</button>
-        <button role="tab" data-clip="sea-deep" aria-selected="false">The deep</button>
-        <button role="tab" data-clip="sea-open" aria-selected="false">Open water</button>
+      <div class="show-screen" data-azoki="realm sea" data-scene="high-pass" data-with="#duo"><img src="video/studio/realm-highpass.jpg" alt="Code Realm: a mounted knight in a blizzard faces a dragon, drawn in coloured letters" loading="lazy" width="1280" height="720"></div>
+      <div class="show-tabs" role="tablist" aria-label="Code Realm paintings" data-for="realm">
+        <button type="button" role="tab" data-to="high-pass" data-still="video/studio/realm-highpass.jpg" aria-selected="true">The High Pass</button>
+        <button type="button" role="tab" data-to="vigil" data-still="video/studio/realm-vigil.jpg" aria-selected="false">The Vigil</button>
+        <button type="button" role="tab" data-to="wanderer" data-still="video/studio/realm-wanderer.jpg" aria-selected="false">The Wanderer</button>
+        <button type="button" role="tab" data-to="white-stag" data-still="video/studio/realm-stag.jpg" aria-selected="false">The White Stag</button>
+        <button type="button" role="tab" data-to="broadside" data-still="video/studio/realm-broadside.jpg" aria-selected="false">The Broadside</button>
+        <button type="button" role="tab" data-to="landfall" data-still="video/studio/realm-landfall.jpg" aria-selected="false">The Landfall</button>
       </div>
-      <div class="show-info">
-        <div class="show-name"><p class="show-kind">Live wallpaper · Windows</p><h3>Code Sea</h3></div>
-        <p class="show-line">A living ocean behind your desktop icons, drawn entirely in text. Every creature is a 3D model redrawn in letters each frame, and a whale rises at the top of every hour.</p>
+      <div class="show-tabs" role="tablist" aria-label="Code Sea waves" data-for="sea" hidden>
+        <button type="button" role="tab" data-to="whale" data-still="video/studio/sea-whale.jpg" aria-selected="false">The whale</button>
+        <button type="button" role="tab" data-to="school" data-still="video/studio/sea-school.jpg" aria-selected="false">The school</button>
+        <button type="button" role="tab" data-to="bloom" data-still="video/studio/sea-bloom.jpg" aria-selected="false">Jelly bloom</button>
+        <button type="button" role="tab" data-to="deep" data-still="video/studio/sea-deep.jpg" aria-selected="false">The deep</button>
+        <button type="button" role="tab" data-to="open" data-still="video/studio/sea-open.jpg" aria-selected="false">Open water</button>
+      </div>
+      <div class="show-info" data-for="realm">
+        <div class="show-name"><p class="show-kind">Live wallpaper · Windows, Mac next</p><h3>Code Realm</h3></div>
+        <p class="show-line">Ten cinematic paintings redrawn live in thousands of coloured letters: figures breathe, banners ripple, lightning strikes, and the light follows your real clock. The paintings are AI-assisted; the tracing, movement and letters are code.</p>
         <div class="show-buy">
-          <p class="show-status"><span class="dot live"></span>Released · v1.0.0 · Free</p>
+          <p class="show-status"><span class="dot live"></span>Released · Free</p><!--v-->
           <div class="row">
-            <a class="btn amber" href="https://braydon262.itch.io/code-sea" target="_blank" rel="noopener">Download free</a>
-            <a class="btn" href="https://azokistudios.com/codesea/" target="_blank" rel="noopener">Read more <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="btn amber" href="https://azokistudios.com/coderealm/" target="_blank" rel="noopener">See it full screen <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="btn" href="https://azokistudios.com/coderealm/#get" target="_blank" rel="noopener">Download free</a>
           </div>
         </div>
       </div>
-    </article>
-  </section>
-
-  <section class="wrap" id="coderealm">
-    <article class="show reveal" style="--accent:#f0b25a">
-      <div class="show-screen">
-        <video muted playsinline preload="none" poster="video/studio/realm-vigil.jpg" data-clip="realm-vigil" aria-label="Code Realm running: a painting redrawn in coloured letters, moving"></video>
-      </div>
-      <div class="show-tabs" role="tablist" aria-label="Code Realm scenes">
-        <button role="tab" data-clip="realm-vigil" aria-selected="true">The Vigil</button>
-        <button role="tab" data-clip="realm-highpass" aria-selected="false">The High Pass</button>
-        <button role="tab" data-clip="realm-wanderer" aria-selected="false">The Wanderer</button>
-        <button role="tab" data-clip="realm-broadside" aria-selected="false">The Broadside</button>
-        <button role="tab" data-clip="realm-stag" aria-selected="false">The White Stag</button>
-        <button role="tab" data-clip="realm-landfall" aria-selected="false">The Landfall</button>
-      </div>
-      <div class="show-info">
-        <div class="show-name"><p class="show-kind">Live wallpaper · Windows · new this week</p><h3>Code Realm</h3></div>
-        <p class="show-line">Ten cinematic paintings redrawn in thousands of coloured letters and kept alive: figures breathe, banners ripple, fires flicker and the light follows your real clock. The paintings are AI-assisted; the tracing and animation are code.</p>
+      <div class="show-info" data-for="sea" hidden>
+        <div class="show-name"><p class="show-kind">Live wallpaper · Windows, Mac next</p><h3>Code Sea</h3></div>
+        <p class="show-line">A living ocean drawn entirely in text. Every creature is a 3D model redrawn in letters each frame. Sweep through the fish, click to feed them, and on your desktop a whale rises at the top of every hour.</p>
         <div class="show-buy">
-          <p class="show-status"><span class="dot live"></span>Released · v1.0.0 · Free</p>
+          <p class="show-status"><span class="dot live"></span>Released · Free</p><!--v-->
           <div class="row">
-            <a class="btn amber" href="https://braydon262.itch.io/code-realm" target="_blank" rel="noopener">Download free</a>
-            <a class="btn" href="https://azokistudios.com/coderealm/" target="_blank" rel="noopener">Read more <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="btn amber" href="https://azokistudios.com/codesea/" target="_blank" rel="noopener">Dive in full screen <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="btn" href="https://azokistudios.com/codesea/#get" target="_blank" rel="noopener">Download free</a>
           </div>
         </div>
       </div>
@@ -576,7 +573,7 @@
     <ul class="career reveal">
       <li><span class="yr">2026 to now</span><b>Loan Officer, MortgagePros</b><span>Back to producing full time, as one of the company's top producers by volume.</span></li>
       <li><span class="yr">2024 to 2026</span><b>Director, MortgagePros</b><span>Led 9 licensed loan officers. 434 loans closed, UWM Top 1% in 2024 and 2025, 2 reps promoted into leadership.</span></li>
-      <li><span class="yr">2026</span><b>Founder, Azoki Studios</b><span>Eight products and three live sites. Code Sea, Code Realm and Desktop Reef are released and on sale; Hearthside, Coded Lens, Gremlets and Hyaline are free to use.</span></li>
+      <li><span class="yr">2026</span><b>Founder, Azoki Studios</b><span>Eight products and three live sites. Code Sea, Code Realm and Desktop Reef are released and free; Hearthside, Coded Lens, Gremlets and Hyaline are free to use.</span></li>
       <li><span class="yr">2026</span><b>AI builder</b><span>Claude, Claude Code, n8n and the OpenAI API. Google AI Essentials and 22 Anthropic Academy certificates.</span></li>
       <li><span class="yr">2022 to 2024</span><b>Loan Officer, MortgagePros</b><span>#1 closer company wide in 2023. 84 loans in under two years, $30.6M lifetime volume.</span></li>
     </ul>
@@ -648,6 +645,11 @@
 
 <script type="module" src="js/portfolio.js"></script>
 <script src="js/site.js" defer></script>
+<script type="module">
+/* the live wallpapers come from azokistudios.com; if that can't be reached the pictures stay */
+const base = ['localhost', '127.0.0.1'].includes(location.hostname) ? 'http://' + location.hostname + ':8130' : 'https://azokistudios.com';
+import(base + '/live/stage.js?v=230').then((m) => m.frames()).catch(() => {});
+</script>
 <script>/* old links to #made moved to the Made page */if(['#made','#stitch','#azoki'].includes(location.hash))location.replace('made/'+location.hash)</script>
 <script>/* old resume links point to #sales-demo */if(location.hash==='#sales-demo')addEventListener('load',()=>document.getElementById('demo-video')?.scrollIntoView())</script>
 </body>
